@@ -1,0 +1,17 @@
+## Simple Stream Problems (Quick Practice)
+
+1. Filter all even numbers from a list.
+2. Filter all strings that start with the letter "A".
+3. Convert a list of strings to uppercase.
+4. Convert a list of strings to their lengths.
+5. Find the sum of all numbers in a list.
+6. Find the maximum number in a list.
+7. Find the minimum number in a list.
+8. Remove duplicates from a list.
+9. Sort a list of integers in ascending order.
+10. Sort a list of strings in descending order.s
+11. Count how many strings have length greater than 5.
+12. Count how many numbers are greater than 50.
+13. Collect the first 5 elements from a list.
+14. Skip the first 3 elements from a list.
+15. Join a list of strings into a single string separated by commas.
