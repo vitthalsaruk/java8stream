@@ -8,6 +8,8 @@ public class Java8streamApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(Java8streamApplication.class, args);
+        System.out.println("Stached this change");
 	}
+
 
 }
